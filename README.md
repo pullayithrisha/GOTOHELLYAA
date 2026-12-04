@@ -28,6 +28,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -84,6 +85,7 @@
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/pullayithrisha/GOTOHELLYAA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
